@@ -1,0 +1,95 @@
+.apps-graphic {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.apps-center {
+  width: 120px;
+  height: 120px;
+  background: #ffffff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.apps-logo {
+  font-size: 48px;
+  font-weight: 700;
+  color: #043873;
+}
+
+.apps-icons {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.app-icon {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  background: #ffffff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 3;
+}
+
+.app-icon-1 {
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.app-icon-2 {
+  top: 30%;
+  right: 15%;
+}
+
+.app-icon-3 {
+  bottom: 30%;
+  right: 15%;
+}
+
+.app-icon-4 {
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.app-icon-5 {
+  bottom: 30%;
+  left: 15%;
+}
+
+.app-icon-6 {
+  top: 30%;
+  left: 15%;
+}
+
+.apps-connections {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+

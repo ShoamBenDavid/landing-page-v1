@@ -1,0 +1,73 @@
+.apps-integration-section {
+  background: #043873;
+  padding: 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.apps-integration-section::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background: url("data:image/svg+xml,%3Csvg width='400' height='400' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0,200 Q100,100 200,200 T400,200' stroke='%234F9CF9' stroke-width='2' fill='none' opacity='0.3'/%3E%3C/svg%3E") no-repeat;
+  background-size: cover;
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+.apps-integration-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.apps-integration-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.apps-integration-title {
+  font-size: 56px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.apps-integration-description {
+  font-size: 18px;
+  color: #ffffff;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.apps-integration-graphic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 968px) {
+  .apps-integration-section {
+    padding: 60px 40px;
+  }
+  
+  .apps-integration-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .apps-integration-title {
+    font-size: 40px;
+  }
+}
+
+
